@@ -1,0 +1,64 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env*.local
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Android builds locais
+*.apk
+*.aab
+
+# Banco de dados e backups financeiros pessoais
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backup_financas_*.json
+
+# Cobertura de testes
+coverage/
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+
+# Planejamento local (não versionar)
+/planejamento/
